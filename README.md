@@ -12,11 +12,11 @@ This dashboard helps stakeholders understand operational performance, identify c
 
 ### Booking & Revenue Analysis Dashboard
 
-> Add screenshot here
+<img width="918" height="509" alt="ola2" src="https://github.com/user-attachments/assets/8f81680b-f783-4a53-8cd3-089defc9849c" />
 
 ### Cancellation Analysis Dashboard
 
-> Add screenshot here
+<img width="932" height="513" alt="ola1" src="https://github.com/user-attachments/assets/a689aa8a-255c-41a5-8aaa-75a68f0af23d" />
 
 ---
 
